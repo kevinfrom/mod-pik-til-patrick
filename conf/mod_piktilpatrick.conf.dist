@@ -1,0 +1,24 @@
+#
+# Copyright (C) 2016+ AzerothCore <www.azerothcore.org>, released under GNU AGPL v3 license: https://github.com/azerothcore/azerothcore-wotlk/blob/master/LICENSE-AGPL3
+#
+
+[worldserver]
+
+########################################
+# PikTilPatrick module configuration
+########################################
+
+# Enable the module (default: 1)
+PikTilPatrick.Enable = 1
+
+# Give all new characters a 36-slot bag (default: 1)
+PikTilPatrick.NewCharacter.GiveBigBag = 1
+
+# Teach all new characters apprentice riding (default: 1)
+PikTilPatrick.NewCharacter.TeachRiding = 1
+
+# Teach all new characters all weapon skills for their class (default: 1)
+PikTilPatrick.NewCharacter.TeachWeapons = 1
+
+# Make all new characters exalted with the main cities of their faction (default: 1)
+PikTilPatrick.NewCharacter.ExaltedWithFaction = 1
