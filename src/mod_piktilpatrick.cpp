@@ -7,6 +7,7 @@ class PikTilPatrick_Player : public PlayerScript
     {
         std::vector<uint32> items = {
             23162, // Foror's Crate of Endless Resist Gear Storage (36 Slot)
+            701000, // Tome of World Flying (custom mount that allows flying everywhere)
         };
 
         for (uint32 itemId: items)
@@ -55,11 +56,6 @@ class PikTilPatrick_Player : public PlayerScript
             spells.push_back(34406); // Brown Elekk
             spells.push_back(35710); // Swift Purple Elekk
             spells.push_back(35713); // Swift Green Elekk
-
-            // Flying mounts
-            spells.push_back(32235); // Golden Gryphon
-            spells.push_back(32239); // Ebon Gryphon
-            spells.push_back(32240); // Snowy Gryphon
         }
 
         if (player->GetTeamId() == TEAM_HORDE)
@@ -88,11 +84,6 @@ class PikTilPatrick_Player : public PlayerScript
             spells.push_back(34795); // Red Hawkstrider
             spells.push_back(35018); // Blue Hawkstrider
             spells.push_back(35020); // Purple Hawkstrider
-
-            // Flying mounts
-            spells.push_back(32243); // Tawny Wind Rider
-            spells.push_back(32244); // Blue Wind Rider
-            spells.push_back(32245); // Green Wind Rider
         }
 
         for (uint32 spellId : spells)
