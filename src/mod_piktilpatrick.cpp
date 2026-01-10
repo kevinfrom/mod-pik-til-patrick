@@ -212,7 +212,7 @@ class PikTilPatrick_Player : public PlayerScript
         {
             if (player->GetReputationRank(factionId) != REP_EXALTED)
             {
-                player->SetReputation(factionId, REP_EXALTED);
+                player->SetReputation(factionId, 999999);
             }
         }
     }
