@@ -7,7 +7,6 @@ class PikTilPatrick_Player : public PlayerScript
     {
         std::vector<uint32> items = {
             23162, // Foror's Crate of Endless Resist Gear Storage (36 Slot)
-            701000, // Tome of World Flying (custom mount that allows flying everywhere)
         };
 
         for (uint32 itemId: items)
@@ -26,6 +25,7 @@ class PikTilPatrick_Player : public PlayerScript
             33391, // Journeyman Riding (40)
             34090, // Expert Riding / Flying (60)
             34091, // Artisan Riding / Flying (70)
+            31700, // Black Qiraji Battle Tank (fly mount which can fly everywhere)
         };
 
         if (player->GetTeamId() == TEAM_ALLIANCE)
