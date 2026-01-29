@@ -25,6 +25,7 @@ class PikTilPatrick_Player : public PlayerScript
             33391, // Journeyman Riding (40)
             34090, // Expert Riding / Flying (60)
             34091, // Artisan Riding / Flying (70)
+            54197, // Cold Weather Flying (flying in Northrend)
             31700, // Black Qiraji Battle Tank (fly mount which can fly everywhere)
         };
 
